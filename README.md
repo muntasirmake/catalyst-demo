@@ -1,4 +1,4 @@
-# Catalyst × MTB Neo STARS — Demo Export
+# STARS × MTB — Demo Export
 
 A fully self-contained interactive demo. No backend, no build step, no API keys.  
 All state is stored in `localStorage` and shared across browser tabs in real time.
@@ -8,7 +8,7 @@ All state is stored in `localStorage` and shared across browser tabs in real tim
 ## Quick start
 
 ```bash
-cd catalyst-mtb-demo
+cd stars-mtb-demo
 npm install
 npm run dev
 ```
@@ -27,11 +27,11 @@ infinity-mtb-demo/
 ├── package.json
 ├── infinity.css                ← Shared design system styles
 │
-├── Infinity Console.html       ← Admin console (login + full app — Catalyst branded)
-├── Demo Simulator.html         ← Internal simulator controls
+├── admin.html                  ← STARS Admin Console (login + full app)
+├── simulator.html              ← Internal simulator controls
 │
 ├── mobile/
-│   ├── MTB Neo STARS.html      ← Customer mobile app
+│   ├── app.html                ← Customer mobile app (MTB Neo)
 │   └── ios-frame.jsx           ← iOS device frame component
 │
 └── console/

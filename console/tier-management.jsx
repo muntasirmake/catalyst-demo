@@ -1,4 +1,4 @@
-// Infinity console — Tier Management page
+// STARS Admin Console — Tier Management page
 const { useState: uTM } = React;
 
 function TierManagementPage({ onCreate }) {

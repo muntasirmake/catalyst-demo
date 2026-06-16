@@ -1,4 +1,4 @@
-// Infinity console — shared UI bits + pages
+// STARS Admin Console — shared UI bits + pages
 const { useState } = React;
 const Ic = (name, props) => window.I[name] ? window.I[name](props) : null;
 

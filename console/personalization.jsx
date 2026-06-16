@@ -1,4 +1,4 @@
-// Infinity console — Personalization Engine page
+// STARS Admin Console — Personalization Engine page
 const { useState: uPE } = React;
 
 const PE_STATUS_TONE = {

@@ -1,7 +1,7 @@
 {
-  "name": "catalyst-mtb-demo",
+  "name": "stars-mtb-demo",
   "version": "1.0.0",
-  "description": "Catalyst × MTB Neo STARS Loyalty Demo — static site",
+  "description": "STARS × MTB Neo Loyalty Demo — static site",
   "scripts": {
     "dev":   "npx http-server . -p 3000 --cors -o /index.html",
     "start": "npx http-server . -p 3000 --cors -o /index.html"

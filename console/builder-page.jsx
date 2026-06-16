@@ -1,4 +1,4 @@
-// Infinity console — Full-page Campaign Builder (v2)
+// STARS Admin Console — Full-page Campaign Builder (v2)
 const { useState: usBP } = React;
 
 const BP_STEPS = [
@@ -207,7 +207,7 @@ function BPTrigger({ f, set }) {
   const cnt    = f.triggerCount;
   const win    = f.triggerWindow;
   const validItems = [
-    { label:'Core banking event mapped',         ok:true,              desc:'BillPay.Completed → Infinity trigger handler' },
+    { label:'Core banking event mapped',         ok:true,              desc:'BillPay.Completed → STARS trigger handler' },
     { label:'Bill payment category verified',    ok:true,              desc:`${cat} confirmed in MTB Neo ledger category map` },
     { label:'Duplicate transaction protection',  ok:excl.dupeBillers,  desc:excl.dupeBillers?'Same-day duplicate biller exclusion enabled':'Not enabled — consider enabling for integrity' },
     { label:'Risk review required',              ok:false,             desc:'Campaigns with ৳500+ threshold require Risk sign-off before Demo Mode' },
@@ -340,7 +340,7 @@ function BPTrigger({ f, set }) {
       {/* 5. Validation status */}
       <div style={BPS.sec}>
         <div style={BPS.stitle}>Validation status</div>
-        <div style={BPS.sdesc}>Automated checks run against the MTB Neo integration layer and Infinity Rules Engine configuration.</div>
+        <div style={BPS.sdesc}>Automated checks run against the MTB Neo integration layer and STARS Rules Engine configuration.</div>
         <div style={BPS.card}>
           <div style={BPS.pad}>
             <div className="grid" style={{gap:0}}>
@@ -384,7 +384,7 @@ function BPReward({ f, set }) {
   const starsExp = parseInt(reward||0) * 8400;
 
   const validItems = [
-    { label:'STARS wallet mapped',                 ok:true,  desc:'Member STARS wallet linked to Infinity ledger' },
+    { label:'STARS wallet mapped',                 ok:true,  desc:'Member STARS wallet linked to STARS ledger' },
     { label:'Issuance rule configured',            ok:true,  desc:`${reward} STARS flat reward on trigger completion` },
     { label:'Expiry policy applied',               ok:true,  desc:`STARS expire after ${expiry} months from issuance` },
     { label:'Liability estimate generated',        ok:true,  desc:'৳4.2L estimated across projected eligible members' },
@@ -661,7 +661,7 @@ function BPLimits({ f, set }) {
       {/* 4. Auto-pause rules */}
       <div style={BPS.sec}>
         <div style={BPS.stitle}>Auto-pause rules</div>
-        <div style={BPS.sdesc}>Configure the thresholds at which Infinity automatically suspends this campaign and escalates to Program Admin and Risk.</div>
+        <div style={BPS.sdesc}>Configure the thresholds at which STARS automatically suspends this campaign and escalates to Program Admin and Risk.</div>
         <div style={BPS.card}>
           <div style={BPS.pad}>
             <div className="grid" style={{gap:20}}>

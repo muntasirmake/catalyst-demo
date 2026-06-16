@@ -1,4 +1,4 @@
-// Infinity console — Rules Engine (full-page v2)
+// STARS Admin Console — Rules Engine (full-page v2)
 const { useState: uRE } = React;
 
 const RULE_TYPE_TONE = {

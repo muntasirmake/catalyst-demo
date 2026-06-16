@@ -1,4 +1,4 @@
-// Infinity console — sample data
+// STARS Admin Console — sample data
 window.DATA = {
   kpis: [
     { label: 'Loyalty members', value: '185,420', icon: 'users', delta: '+4.8%', dir: 'up', vs: 'vs last month' },

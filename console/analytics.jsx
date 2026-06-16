@@ -1,4 +1,4 @@
-// Infinity console — Analytics & Liability page
+// STARS Admin Console — Analytics & Liability page
 const { useState: uAL } = React;
 
 function AnalyticsPage({ campaigns, onOpenBudget, onCreate }) {

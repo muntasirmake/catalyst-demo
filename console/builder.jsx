@@ -1,4 +1,4 @@
-// Infinity console — Campaign Builder modal (multi-step)
+// STARS Admin Console — Campaign Builder modal (multi-step)
 const { useState: uSt } = React;
 
 const STEPS = ['Basics', 'Audience', 'Rewards & rules', 'Budget', 'Review'];

@@ -1,4 +1,4 @@
-// Infinity console — Integrations (full-page v2)
+// STARS Admin Console — Integrations (full-page v2)
 const { useState: uINT } = React;
 
 const INT_TYPE_TONE = {

@@ -1,4 +1,4 @@
-// Infinity console — Gamification page
+// STARS Admin Console — Gamification page
 
 // Register gamification icon (shield + star — engagement credential)
 window.I.gamification = ({size=18,sw=1.6,...p}={}) =>

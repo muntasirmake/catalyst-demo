@@ -1,4 +1,4 @@
-// Infinity console — Customer Segments page
+// STARS Admin Console — Customer Segments page
 const { useState: uCS } = React;
 
 const SEG_TYPE_TONE = {

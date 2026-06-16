@@ -1,4 +1,4 @@
-// Infinity console — secondary pages + modals
+// STARS Admin Console — secondary pages + modals
 const { useState: uS } = React;
 
 // ---------------- CAMPAIGNS PAGE ----------------

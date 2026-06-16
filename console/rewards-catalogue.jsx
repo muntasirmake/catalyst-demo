@@ -1,4 +1,4 @@
-// Infinity console — Rewards Catalogue page
+// STARS Admin Console — Rewards Catalogue page
 const { useState: uRC } = React;
 
 const REWARD_STATUS_TONE = {

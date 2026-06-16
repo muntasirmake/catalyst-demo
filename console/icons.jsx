@@ -1,4 +1,4 @@
-// Infinity console — icon set. 1.6px geometric line icons.
+// STARS Admin Console — icon set. 1.6px geometric line icons.
 const I = {};
 const mk = (paths) => ({ size = 18, sw = 1.6, ...p } = {}) =>
   React.createElement('svg', { width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: sw, strokeLinecap: 'round', strokeLinejoin: 'round', ...p },
